@@ -1,6 +1,31 @@
 # Roadmap for Alchemlyb
 
+## Aims
+
+(Open for discussion!)
+
+1. To provide a modular, robust, and rigorously tested library for alchemical free energy calculations.
+2. To provide state-of-the-art and best-practice implementations of algorithms for (1) pre-processing and (2) estimation
+3. To provide modular tools for the analysis of sampling and convergence of alchemical free energy calculations.
+4. To make it easy to couple structural analysis (e.g. conformations, dihedrals, other abitrary coordinate-based features, solvation, ligand degrees of freedom) with alchemical analysis. alchemlyb already makes it easy to pre-process  "alchemical" dataframes (dH/dl or u_nk timeseries) by slicing but this needs to be shown-off (examples, tutorial).
+5. To become a community driven project.
+
 
 ## Interested parties
+- Oliver Beckstein [@orbeckst](https://github.com/orbeckst), Arizona State University
+  - currently maintaining the library (in stewardship mode...)
+  - uses it in-house
 
-## Desired Features
+## Immediate/pressing requirements
+### parsers
+- Amber TI [#10](https://github.com/alchemistry/alchemlyb/issues/10)
+- Gromacs extended ensemble [#14](https://github.com/alchemistry/alchemlyb/issues/14): 
+  - lambda exchange
+
+### test data
+We need small data sets for *test driven* development. Data sets are packaged separately in the [alchemistry/alchemtest](https://github.com/alchemistry/alchemtest) package. See [contributing data to alchemtest](https://github.com/alchemistry/alchemtest/wiki/contributing) for further details.
+
+- Amber TI [#10](https://github.com/alchemistry/alchemlyb/issues/10)
+- Gromacs extended ensemble [#14](https://github.com/alchemistry/alchemlyb/issues/14)
+
+
