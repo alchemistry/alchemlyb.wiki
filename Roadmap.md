@@ -21,6 +21,7 @@
   - Somewhat limited bandwidth but working with [@shuail](https://github.com/shuail) and [@marcelschumann2](https://github.com/marcelschumann2) to contribute amber parsers and tests.
 - David Mobley, UCI [@davidlmobley](https://github.com/davidlmobley)
   - Limited bandwidth at present, but ultimately someone from the group will likely be involved, plus I can pass on lessons learned, things to avoid, etc. 
+  - Very involved with legacy alchemical analysis, but also currently afraid of changing anything in it because of the lack of continuous integration testing to ensure that changes don't break it (bad) or make it incorrect (worse).
 
 ## Immediate/pressing requirements
 ### parsers
@@ -28,10 +29,15 @@
 - Gromacs extended ensemble [#14](https://github.com/alchemistry/alchemlyb/issues/14): 
   - lambda exchange
 
+(Note that each should be accompanied by tests; Ideally, tests should be written first to allow for test-driven development.)
+
 ### test data
 We need small data sets for *test driven* development. Data sets are packaged separately in the [alchemistry/alchemtest](https://github.com/alchemistry/alchemtest) package. See [contributing data to alchemtest](https://github.com/alchemistry/alchemtest/wiki/contributing) for further details.
 
+**Data needed**:
 - Amber TI [#10](https://github.com/alchemistry/alchemlyb/issues/10)
 - Gromacs extended ensemble [#14](https://github.com/alchemistry/alchemlyb/issues/14)
 
+
+## Longer-term requirements
 
