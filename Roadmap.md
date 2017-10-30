@@ -15,6 +15,8 @@
 - Oliver Beckstein [@orbeckst](https://github.com/orbeckst), Arizona State University
   - currently maintaining the library (in stewardship mode...)
   - uses it in-house
+- Michael Shirts, University of Colorado Boulder
+  - Working to get the nice features of [alchemical-analysis](https://github.com/MobleyLab/alchemical-analysis) on top of an extensible library. 
 
 ## Immediate/pressing requirements
 ### parsers
