@@ -17,11 +17,8 @@
   - uses it in-house
 - Michael Shirts, University of Colorado Boulder
   - Working to get the nice features of [alchemical-analysis](https://github.com/MobleyLab/alchemical-analysis) on top of an extensible library. 
-<<<<<<< HEAD
 - Bryce Allen, STX, @brycestx
   - Somewhat limited bandwidth but working with @shuail and @marcelschumann2 to contribute amber parsers and tests.
-=======
->>>>>>> parent of 511353e... added to interested parties
 
 ## Immediate/pressing requirements
 ### parsers
