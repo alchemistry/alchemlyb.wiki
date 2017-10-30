@@ -19,6 +19,8 @@
   - Working to get the nice features of [alchemical-analysis](https://github.com/MobleyLab/alchemical-analysis) on top of an extensible library. 
 - Bryce Allen, STX, [@brycestx](https://github.com/brycestx)
   - Somewhat limited bandwidth but working with [@shuail](https://github.com/shuail) and [@marcelschumann2](https://github.com/marcelschumann2) to contribute amber parsers and tests.
+- David Mobley, UCI [@davidlmobley](https://github.com/davidlmobley)
+  - Limited bandwidth at present, but ultimately someone from the group will likely be involved, plus I can pass on lessons learned, things to avoid, etc. 
 
 ## Immediate/pressing requirements
 ### parsers
