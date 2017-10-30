@@ -2,14 +2,15 @@
 
 ## Aims
 
-(Open for discussion!)
-
 1. To provide a modular, robust, and rigorously tested library for alchemical free energy calculations.
 2. To provide state-of-the-art and best-practice implementations of algorithms for (1) pre-processing and (2) estimation
 3. To provide modular tools for the analysis of sampling and convergence of alchemical free energy calculations.
-4. To make it easy to couple structural analysis (e.g. conformations, dihedrals, other abitrary coordinate-based features, solvation, ligand degrees of freedom) with alchemical analysis. alchemlyb already makes it easy to pre-process  "alchemical" dataframes (dH/dl or u_nk timeseries) by slicing but this needs to be shown-off (examples, tutorial).
+4. To make it easy to couple structural analysis (e.g. conformations, dihedrals, other abitrary coordinate-based features, solvation, ligand degrees of freedom) with alchemical analysis
 5. To become a sustainable, community-driven project.
 
+The foundation is Aim 1 but everyone on the 2017-10-30 call agreed that 2-4 are necessary to drive adoption and give people an immediate reason to use it. 5 is important for the long-term health of the project (and wide adoption).
+
+Test-driven development is key (see [[Developer Guide]]) (to fulfill Aim 1) but also as a means to allow different contributors to add code to the library without fear of breaking working code, thus enabling Aim 5.
 
 ## Interested parties
 - Oliver Beckstein [@orbeckst](https://github.com/orbeckst), Arizona State University
@@ -30,6 +31,13 @@
   - lambda exchange
 
 (Note that each should be accompanied by tests; Ideally, tests should be written first to allow for test-driven development.)
+
+### docs
+#### Howtos
+* Show how it is already possible to couple conformational analysis to alechemical analysis. alchemlyb already makes it easy to pre-process  "alchemical" dataframes (dH/dl or u_nk timeseries) by slicing but this needs to be shown-off (examples, tutorial).
+
+#### Tutorials
+* Show how to apply alchemlyb-based workflows to real-world examples (e.g., model systems that @brycestx mentioned).
 
 ### test data
 We need small data sets for *test driven* development. Data sets are packaged separately in the [alchemistry/alchemtest](https://github.com/alchemistry/alchemtest) package. See [contributing data to alchemtest](https://github.com/alchemistry/alchemtest/wiki/contributing) for further details.
