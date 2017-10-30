@@ -8,7 +8,7 @@
 2. To provide state-of-the-art and best-practice implementations of algorithms for (1) pre-processing and (2) estimation
 3. To provide modular tools for the analysis of sampling and convergence of alchemical free energy calculations.
 4. To make it easy to couple structural analysis (e.g. conformations, dihedrals, other abitrary coordinate-based features, solvation, ligand degrees of freedom) with alchemical analysis. alchemlyb already makes it easy to pre-process  "alchemical" dataframes (dH/dl or u_nk timeseries) by slicing but this needs to be shown-off (examples, tutorial).
-5. To become a community driven project.
+5. To become a sustainable, community-driven project.
 
 
 ## Interested parties
