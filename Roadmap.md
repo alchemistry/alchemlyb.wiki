@@ -40,4 +40,4 @@ We need small data sets for *test driven* development. Data sets are packaged se
 
 
 ## Longer-term requirements
-
+- Data for Chodera's Yank; coordinate with Chodera lab?
