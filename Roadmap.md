@@ -23,7 +23,9 @@ Test-driven development is key (see [[Developer Guide]]) (to fulfill Aim 1) but 
 - David Mobley, UCI [@davidlmobley](https://github.com/davidlmobley)
   - Limited bandwidth at present, but ultimately someone from the group will likely be involved, plus I can pass on lessons learned, things to avoid, etc. 
   - Very involved with legacy alchemical analysis, but also currently afraid of changing anything in it because of the lack of continuous integration testing to ensure that changes don't break it (bad) or make it incorrect (worse).
-
+- Shuai Liu, STX, [@shuail](https://github.com/shuail)
+  - add the amber TI parser and test code for the parser
+  - Long term: migrate other functions from alchemical-analysis
 ## Immediate/pressing requirements
 ### parsers
 - Amber TI [#10](https://github.com/alchemistry/alchemlyb/issues/10)
