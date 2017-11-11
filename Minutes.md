@@ -1,0 +1,5 @@
+Interested parties are holding a bi-weekly conference call to discuss the library and decide on directions. 
+
+When available minutes are posted here on the wiki for reference. (Do not include any sensitive information.)
+
+* [[Minutes 2017-11-13]]
