@@ -8,7 +8,7 @@
 4. To make it easy to couple structural analysis (e.g. conformations, dihedrals, other arbitrary coordinate-based features, solvation, ligand degrees of freedom) with alchemical analysis
 5. To become a sustainable, community-driven project.
 
-The foundation is Aim 1 but everyone on the 2017-10-30 call agreed that 2-4 are necessary to drive adoption and give people an immediate reason to use it. 5 is important for the long-term health of the project (and wide adoption).
+The foundation is Aim 1 but everyone on the [[2017-10-30 call|Minutes-2017-10-30]] agreed that 2-4 are necessary to drive adoption and give people an immediate reason to use it. 5 is important for the long-term health of the project (and wide adoption).
 
 Test-driven development is key (see [[Developer Guide]]) (to fulfill Aim 1) but also as a means to allow different contributors to add code to the library without fear of breaking working code, thus enabling Aim 5.
 
