@@ -5,7 +5,7 @@
 1. To provide a modular, robust, and rigorously tested library for alchemical free energy calculations.
 2. To provide state-of-the-art and best-practice implementations of algorithms for (1) pre-processing and (2) estimation
 3. To provide modular tools for the analysis of sampling and convergence of alchemical free energy calculations.
-4. To make it easy to couple structural analysis (e.g. conformations, dihedrals, other abitrary coordinate-based features, solvation, ligand degrees of freedom) with alchemical analysis
+4. To make it easy to couple structural analysis (e.g. conformations, dihedrals, other arbitrary coordinate-based features, solvation, ligand degrees of freedom) with alchemical analysis
 5. To become a sustainable, community-driven project.
 
 The foundation is Aim 1 but everyone on the 2017-10-30 call agreed that 2-4 are necessary to drive adoption and give people an immediate reason to use it. 5 is important for the long-term health of the project (and wide adoption).
