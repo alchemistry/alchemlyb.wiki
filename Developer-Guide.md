@@ -13,6 +13,7 @@ Development happens on the *master* branch. The master branch is supposed to be 
 * For each PR, the whole test suite is run (on Travis CI). If your PR does not pass tests then it will typically not be accepted. Ask for help (ping other developers with @NAME mentioning them in the comments of your PR).
 * PRs are typically merged (or rebased onto master) but sometimes the developer in charge can also decide to squash all commits (especially when there are many incremental commits) in order to keep the history clean.
 
+For more details see [[How to do PRs]].
 
 ## Contributing
 
