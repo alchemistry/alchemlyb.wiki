@@ -28,7 +28,7 @@ Test-driven development is key (see [[Developer Guide]]) (to fulfill Aim 1) but 
   - Long term: migrate other functions from alchemical-analysis
 ## Immediate/pressing requirements
 ### parsers
-- [ ] Amber TI [#10](https://github.com/alchemistry/alchemlyb/issues/10)
+- [x] Amber TI [#10](https://github.com/alchemistry/alchemlyb/issues/10)
 - [ ] Gromacs extended ensemble [#14](https://github.com/alchemistry/alchemlyb/issues/14): 
   - [ ] lambda exchange
 
