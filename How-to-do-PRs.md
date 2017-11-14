@@ -14,3 +14,5 @@ git commit ...
 git push -u origin issue-NNN-SUMMARY
 # use GitHub to create a PR from the branch
 ```
+
+If you use your own **fork** to create the PRs read GitHub's documentation on [Working with Forks](https://help.github.com/articles/working-with-forks/). 
