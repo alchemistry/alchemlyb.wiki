@@ -1,7 +1,7 @@
 The [[Developer Guide]] provides the broad picture. This page provides more detailed guidance on development with `git` and GitHub. In particular, it provides guidance on how to set up a **pull request** (PR) that is easy to manage.
 
 Create *a new branch* for each PR. The workflow should be:
-```python
+```bash
 git checkout master
 git pull      # update from GitHub
 git checkout -b issue-NNN-SUMMARY
