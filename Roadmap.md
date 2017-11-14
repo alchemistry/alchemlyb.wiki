@@ -28,9 +28,9 @@ Test-driven development is key (see [[Developer Guide]]) (to fulfill Aim 1) but 
   - Long term: migrate other functions from alchemical-analysis
 ## Immediate/pressing requirements
 ### parsers
-- Amber TI [#10](https://github.com/alchemistry/alchemlyb/issues/10)
-- Gromacs extended ensemble [#14](https://github.com/alchemistry/alchemlyb/issues/14): 
-  - lambda exchange
+- [ ] Amber TI [#10](https://github.com/alchemistry/alchemlyb/issues/10)
+- [ ] Gromacs extended ensemble [#14](https://github.com/alchemistry/alchemlyb/issues/14): 
+  - [ ] lambda exchange
 
 (Note that each should be accompanied by tests; Ideally, tests should be written first to allow for test-driven development.)
 
@@ -45,8 +45,8 @@ Test-driven development is key (see [[Developer Guide]]) (to fulfill Aim 1) but 
 We need small data sets for *test driven* development. Data sets are packaged separately in the [alchemistry/alchemtest](https://github.com/alchemistry/alchemtest) package. See [contributing data to alchemtest](https://github.com/alchemistry/alchemtest/wiki/contributing) for further details.
 
 **Data needed**:
-- Amber TI [#10](https://github.com/alchemistry/alchemlyb/issues/10)
-- Gromacs extended ensemble [#14](https://github.com/alchemistry/alchemlyb/issues/14)
+- [x] Amber TI [#10](https://github.com/alchemistry/alchemlyb/issues/10)
+- [ ] Gromacs extended ensemble [#14](https://github.com/alchemistry/alchemlyb/issues/14)
 
 
 ## Longer-term requirements
