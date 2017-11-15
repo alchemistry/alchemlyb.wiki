@@ -31,5 +31,5 @@ git push -u origin issue-NNN-SUMMARY
 For more details read GitHub's
 * [Creating a pull request](https://help.github.com/articles/creating-a-pull-request/) (if you are working directly on the alchemistry repository)
 * [Creating a pull request from a fork](https://help.github.com/articles/creating-a-pull-request-from-a-fork/)
-* 
+
 
