@@ -29,8 +29,8 @@ Test-driven development is key (see [[Developer Guide]]) (to fulfill Aim 1) but 
 ## Immediate/pressing requirements
 ### parsers
 - [x] Amber TI [#10](https://github.com/alchemistry/alchemlyb/issues/10)
-- [ ] Gromacs extended ensemble [#14](https://github.com/alchemistry/alchemlyb/issues/14): 
-  - [ ] lambda exchange
+- [x] Gromacs extended ensemble [#14](https://github.com/alchemistry/alchemlyb/issues/14): 
+  - [x] lambda exchange
 
 (Note that each should be accompanied by tests; Ideally, tests should be written first to allow for test-driven development.)
 
@@ -46,7 +46,7 @@ We need small data sets for *test driven* development. Data sets are packaged se
 
 **Data needed**:
 - [x] Amber TI [#10](https://github.com/alchemistry/alchemlyb/issues/10)
-- [ ] Gromacs extended ensemble [#14](https://github.com/alchemistry/alchemlyb/issues/14)
+- [x] Gromacs extended ensemble [#14](https://github.com/alchemistry/alchemlyb/issues/14)
 
 
 ## Longer-term requirements
