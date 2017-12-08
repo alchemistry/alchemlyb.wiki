@@ -28,18 +28,21 @@ Test-driven development is key (see [[Developer Guide]]) (to fulfill Aim 1) but 
   - Long term: migrate other functions from alchemical-analysis
 ## Immediate/pressing requirements
 ### parsers
-- [x] Amber TI [#10](https://github.com/alchemistry/alchemlyb/issues/10)
+- [x] Amber 
+  - [x] TI [#10](https://github.com/alchemistry/alchemlyb/issues/10)
+  - [ ] FEP/MBAR [#42](https://github.com/alchemistry/alchemlyb/issues/42)
 - [x] Gromacs extended ensemble [#14](https://github.com/alchemistry/alchemlyb/issues/14): 
   - [x] lambda exchange
+- [ ] NAMD [#7](https://github.com/alchemistry/alchemlyb/issues/7)
 
-(Note that each should be accompanied by tests; Ideally, tests should be written first to allow for test-driven development.)
+(Note that each must be accompanied by tests; Ideally, [tests](#test-data) should be written first to allow for test-driven development.)
 
 ### docs
 #### Howtos
-* Show how it is already possible to couple conformational analysis to alechemical analysis. alchemlyb already makes it easy to pre-process  "alchemical" dataframes (dH/dl or u_nk timeseries) by slicing but this needs to be shown-off (examples, tutorial).
+- [ ] Show how it is already possible to couple conformational analysis to alechemical analysis. alchemlyb already makes it easy to pre-process  "alchemical" dataframes (dH/dl or u_nk timeseries) by slicing but this needs to be shown-off (examples, tutorial).
 
 #### Tutorials
-* Show how to apply alchemlyb-based workflows to real-world examples (e.g., model systems that @brycestx mentioned).
+- [ ] Show how to apply alchemlyb-based workflows to real-world examples (e.g., model systems that @brycestx mentioned).
 
 ### test data
 We need small data sets for *test driven* development. Data sets are packaged separately in the [alchemistry/alchemtest](https://github.com/alchemistry/alchemtest) package. See [contributing data to alchemtest](https://github.com/alchemistry/alchemtest/wiki/contributing) for further details.
@@ -47,7 +50,7 @@ We need small data sets for *test driven* development. Data sets are packaged se
 **Data needed**:
 - [x] Amber TI [#10](https://github.com/alchemistry/alchemlyb/issues/10)
 - [x] Gromacs extended ensemble [#14](https://github.com/alchemistry/alchemlyb/issues/14)
-
+- [ ] NAMD [alchemtest #17](https://github.com/alchemistry/alchemtest/issues/17)
 
 ## Longer-term requirements
 - Data for Chodera's Yank; coordinate with Chodera lab?
