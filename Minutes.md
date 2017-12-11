@@ -2,6 +2,7 @@
 
 When available minutes are posted here on the wiki for reference. (Do not include any sensitive information.)
 
+* [[Minutes 2017-12-11]]
 * [[Minutes 2017-11-27]]
 * [[Minutes 2017-11-13]]
 * [[Minutes 2017-10-30]]
