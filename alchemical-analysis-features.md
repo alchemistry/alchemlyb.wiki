@@ -12,12 +12,6 @@ Please also feel free to edit this wiki page and contribute to the discussion.
 
 Please describe the feature and make a case for why you want it included. Add your name/GitHub handle; feel free to add yourself to any existing entries, too. Popular features are more likely to be migrated.
 
-### Overlap matrix
-@orbeckst
-
-- `-w, --overlap         Print out and plot the overlap matrix.`
-- unique functionality, quite useful in visual analysis of the data quality
-
 ### More estimators
 @orbeckst
 
@@ -31,7 +25,14 @@ Please describe the feature and make a case for why you want it included. Add yo
   - UBAR [#26](https://github.com/alchemistry/alchemlyb/issues/26)
   - RBAR [#27](https://github.com/alchemistry/alchemlyb/issues/27)
   - BAR [#28](https://github.com/alchemistry/alchemlyb/issues/28)
+- Are some of these estimators more important than others?
 
+
+### Overlap matrix
+@orbeckst
+
+- `-w, --overlap         Print out and plot the overlap matrix.`
+- unique functionality, quite useful in visual analysis of the data quality
 
 ## Existing features
 The following features already exist
