@@ -26,6 +26,7 @@ Test-driven development is key (see [[Developer Guide]]) (to fulfill Aim 1) but 
 - Shuai Liu, STX, [@shuail](https://github.com/shuail)
   - add the amber TI parser and test code for the parser
   - Long term: migrate other functions from alchemical-analysis
+
 ## Immediate/pressing requirements
 ### parsers
 - [x] Amber 
@@ -51,6 +52,9 @@ We need small data sets for *test driven* development. Data sets are packaged se
 - [x] Amber TI [#10](https://github.com/alchemistry/alchemlyb/issues/10)
 - [x] Gromacs extended ensemble [#14](https://github.com/alchemistry/alchemlyb/issues/14)
 - [ ] NAMD [alchemtest #17](https://github.com/alchemistry/alchemtest/issues/17)
+
+## Librarify alchemical-analysis functionality
+alchemical-analysis announced [migration to alchemlyb](https://github.com/MobleyLab/alchemical-analysis#use-alchemlyb-instead). Prioritization of [[alchemical-analysis features]] to be migrated is an ongoing (early 2018) discussion.
 
 ## Longer-term requirements
 - Data for Chodera's Yank; coordinate with Chodera lab?
