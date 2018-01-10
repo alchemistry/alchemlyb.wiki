@@ -1,5 +1,5 @@
 [alchemical-analysis](https://github.com/MobleyLab/alchemical-analysis) announced in late 2017 that its [features will be moved to alchemlyb](https://github.com/MobleyLab/alchemical-analysis#use-alchemlyb-instead). This is going to be a long and tedious process but it will have the following advantages
-- tested (all code coming into alchemlyb is tested to > 90% coverage, with 95% as a goal)
+- tested (all code coming into alchemlyb is [tested to > 90% coverage](https://github.com/alchemistry/alchemlyb/wiki/Developer-Guide#development), with 95% as a goal)
 - modular (functionality as library functions)
 - Python 3 (and Python 2)
 
