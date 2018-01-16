@@ -10,7 +10,7 @@ Please also feel free to edit this wiki page and contribute to the discussion.
 
 ## Desired alchemical-analysis features
 
-Please describe the feature and make a case for why you want it included. Add your name/GitHub handle; feel free to add yourself to any existing entries, too. Popular features are more likely to be migrated.
+Please describe the feature and make a case for why you want it included. Add your name/GitHub handle; feel free to add yourself to any existing entries, too. Popular features are more likely to be migrated. (See issue [#54](https://github.com/alchemistry/alchemlyb/issues/54) to discuss the process.)
 
 ### More estimators
 @orbeckst
