@@ -31,7 +31,7 @@ Test-driven development is key (see [[Developer Guide]]) (to fulfill Aim 1) but 
 ### parsers
 - [x] Amber 
   - [x] TI [#10](https://github.com/alchemistry/alchemlyb/issues/10)
-  - [ ] FEP/MBAR [#42](https://github.com/alchemistry/alchemlyb/issues/42)
+  - [x] FEP/MBAR [#42](https://github.com/alchemistry/alchemlyb/issues/42)
 - [x] Gromacs extended ensemble [#14](https://github.com/alchemistry/alchemlyb/issues/14): 
   - [x] lambda exchange
 - [ ] NAMD [#7](https://github.com/alchemistry/alchemlyb/issues/7)
@@ -51,7 +51,7 @@ We need small data sets for *test driven* development. Data sets are packaged se
 **Data needed**:
 - [x] Amber TI [#10](https://github.com/alchemistry/alchemlyb/issues/10)
 - [x] Gromacs extended ensemble [#14](https://github.com/alchemistry/alchemlyb/issues/14)
-- [ ] NAMD [alchemtest #17](https://github.com/alchemistry/alchemtest/issues/17)
+- [x] NAMD [alchemtest #17](https://github.com/alchemistry/alchemtest/issues/17)
 
 ## Librarify alchemical-analysis functionality
 alchemical-analysis announced [migration to alchemlyb](https://github.com/MobleyLab/alchemical-analysis#use-alchemlyb-instead). Prioritization of [[alchemical-analysis features]] to be migrated is an ongoing (early 2018) discussion.
