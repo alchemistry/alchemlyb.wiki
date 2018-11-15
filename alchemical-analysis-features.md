@@ -12,6 +12,20 @@ Please also feel free to edit this wiki page and contribute to the discussion.
 
 Please describe the feature and make a case for why you want it included. Add your name/GitHub handle; feel free to add yourself to any existing entries, too. Popular features are more likely to be migrated. (See issue [#54](https://github.com/alchemistry/alchemlyb/issues/54) to discuss the process.)
 
+### Possibility to access the statistical inefficiencies
+
+alchemical-analysis offers information about the statistical inefficiencies of the input datasets - it would be nice to have this information accessible also when using the alchemlyb [implementation](https://github.com/alchemistry/alchemlyb/blob/c2f779b2f2dd82335eeb186ccef0ea8b2fc7d5a2/src/alchemlyb/preprocessing/subsampling.py#L56) 
+
+### Uncorrelation threshold
+
+In alchemical-analysis it is possible to specify a threshold for the number of samples to keep in the uncorrelation process - this is currently not possible in alchemlyb
+
+### Implementation of the dHdl, dHdl_all, dE uncorrelation methods
+
+In principle these methods determine the series that is used in the statistical_inefficiency() function. They should take the datasets as argument and return a series that can be used to do the autocorrelation analysis. It is much easier to reproduce alchemical-analysis calculations when these methods are implemented. 
+
+
+
 ### More estimators
 @orbeckst
 
