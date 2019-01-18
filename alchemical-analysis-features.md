@@ -31,18 +31,18 @@ In principle these methods determine the series that is used in the statistical_
 
 - ` -m METHODS, --methods=METHODS`
 - missing estimators
-  - TI_CUBIC [#21](https://github.com/alchemistry/alchemlyb/issues/21) 
+  - ~TI_CUBIC [#21](https://github.com/alchemistry/alchemlyb/issues/21)~ LOW PRIORITY (closed)
   - DEXP [#22](https://github.com/alchemistry/alchemlyb/issues/22)
   - IEXP [#23](https://github.com/alchemistry/alchemlyb/issues/23)
   - GINS [#24](https://github.com/alchemistry/alchemlyb/issues/24)
   - GDEL [#25](https://github.com/alchemistry/alchemlyb/issues/25)
-  - UBAR [#26](https://github.com/alchemistry/alchemlyb/issues/26)
-  - RBAR [#27](https://github.com/alchemistry/alchemlyb/issues/27)
-  - BAR [#28](https://github.com/alchemistry/alchemlyb/issues/28)
+  - ~UBAR [#26](https://github.com/alchemistry/alchemlyb/issues/26)~ LOW PRIORITY (closed)
+  - ~RBAR [#27](https://github.com/alchemistry/alchemlyb/issues/27)~ NOT REALLY NEEDED (closed)
+  - ~BAR [#28](https://github.com/alchemistry/alchemlyb/issues/28)~ DONE in PR [#60](https://github.com/alchemistry/alchemlyb/pull/60)
 - Are some of these estimators more important than others? [See @mrshirts remarks below; DLM agrees.]
 
 @mrshirts
-- BAR is high priority, because sometimes MBAR can't be done if we don't have energies at all i+1's. The BAR solution can be made very fast (significantly faster than MBAR) (as it is is in the pyMBAR package).
+- ~BAR is high priority, because sometimes MBAR can't be done if we don't have energies at all i+1's. The BAR solution can be made very fast (significantly faster than MBAR) (as it is is in the pyMBAR package).~ DONE in PR [#60](https://github.com/alchemistry/alchemlyb/pull/60)
 - DEXP and IEXP are single state perturbation.  Worth including for comparison. There are two because there are essentially two ways to calculate if you have a series of lambda points. 
 - TI-CUBIC is essentially a higher order integration of the <dH/dl> using cubic splines. Experience (non-exhaustive) has shown that it's not really much better than TI and has a larger chance of failing because of locally high curvature. I think this is lower priority, especially since it's a pain to handle the uncertainties correctly in the code. There could easily be better integration formulas.  IF equally spaced, one could to simpsoms, or romberg, but there doesn't appear to be a general integration algorithm that works well for predefined spacing (as opposed to adaptive spacing).  So could be cut. [DLM: Agree; propose cutting.]
 - GINS and GDEL are the Gaussian approximations to insertion and deletion FEP. We included them because people kept saying that the Gaussian versions worked, and they really only work for linear problems (charging, etc), and we had to have a testbed to show them. Low overhead to put in. [DLM: So low priority (not much value) but worth including.]
