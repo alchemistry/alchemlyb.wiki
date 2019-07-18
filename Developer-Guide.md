@@ -21,6 +21,8 @@ Fork the repository and [[create a PR|How to do PRs]] or, if you have write acce
 
 Discuss all issues related to a PR in the comments to the PR. 
 
+As a new contributor, add yourself to the file `AUTHORS`.
+
 # Release management
 
 * We use [semantic versioning](https://semver.org) MAJOR.MINOR.PATCH (i.e., briefly, major revision changes whenever the API changes in backwards-incompatible manner, MINOR changes for new features, PATCH changes for fixes that correct functionality; as long as MAJOR == 0, we can break the API with increasing MINOR.)
