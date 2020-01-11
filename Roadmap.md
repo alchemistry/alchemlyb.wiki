@@ -36,7 +36,7 @@ Test-driven development is key (see [[Developer Guide]]) (to fulfill Aim 1) but 
   - [x] FEP/MBAR [#42](https://github.com/alchemistry/alchemlyb/issues/42)
 - [x] Gromacs extended ensemble [#14](https://github.com/alchemistry/alchemlyb/issues/14): 
   - [x] lambda exchange
-- [ ] NAMD [#7](https://github.com/alchemistry/alchemlyb/issues/7)
+- [x] NAMD [#7](https://github.com/alchemistry/alchemlyb/issues/7)
 
 (Note that each must be accompanied by tests; Ideally, [tests](#test-data) should be written first to allow for test-driven development.)
 
