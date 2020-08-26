@@ -50,6 +50,8 @@ In principle these methods determine the series that is used in the statistical_
 - RBAR is interesting, since you calculate the UBAR for a series of 'trial' free energies, and choose the one that best satisfies the equations. One can get a very accurate answer with no iteration each step if you know the range to start out with.  PROBABLY not worth supporting, since one is not going to be using alchemlyb adaptively, in the sense that you would need to keep K sets of averages around in between alchemlyb runs.  If one were implemented a code where it was tightly integrated, it could be very useful, but likely not in postanalysis code. [DLM: Propose skipping.]
 
 ### Overlap matrix
+Added in PR [#107](https://github.com/alchemistry/alchemlyb/pull/107)
+
 @orbeckst
 
 - `-w, --overlap         Print out and plot the overlap matrix.`
