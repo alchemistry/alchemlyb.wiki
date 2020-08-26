@@ -50,7 +50,7 @@ In principle these methods determine the series that is used in the statistical_
 - RBAR is interesting, since you calculate the UBAR for a series of 'trial' free energies, and choose the one that best satisfies the equations. One can get a very accurate answer with no iteration each step if you know the range to start out with.  PROBABLY not worth supporting, since one is not going to be using alchemlyb adaptively, in the sense that you would need to keep K sets of averages around in between alchemlyb runs.  If one were implemented a code where it was tightly integrated, it could be very useful, but likely not in postanalysis code. [DLM: Propose skipping.]
 
 ### Overlap matrix
-Added in PR [#107](https://github.com/alchemistry/alchemlyb/pull/107)
+Added in [PR #107](https://github.com/alchemistry/alchemlyb/pull/107)
 
 @orbeckst
 
@@ -61,8 +61,8 @@ Added in PR [#107](https://github.com/alchemistry/alchemlyb/pull/107)
 
 ### Other things available
 @davidlmobley
-- Graphics: Visualization of TI/BAR free energy estimates (as a function of lambda and as a function of time); convergence graphs; visualization of overlap matrix (e.g. DOI 10.1007/s10822-015-9840-9)
-- Graphical visualization for comparison of forward and reverse estimates of free energies
+- Graphics: Visualization of TI/BAR free energy estimates (as a function of lambda and as a function of time); convergence graphs; ~visualization of overlap matrix~ (e.g. DOI 10.1007/s10822-015-9840-9)
+- Graphical visualization for comparison of forward and reverse estimates of free energies (see also [#104](https://github.com/alchemistry/alchemlyb/issues/104))
 - Breakout of individual components of free energy (if not already available; not clear to me without trying)
 - Graphical cross-comparison of analysis techniques when multiple techniques are applied, e.g. DOI 10.1007/s10822-015-9840-9 figure 4.
 - Easy consistency checking across techniques (one of the very valuable things about running multiple analysis techniques is that they often agree, except when there is a problem)
@@ -73,6 +73,7 @@ The following features already exist
 - subsampling (with [preprocessing.subsampling.statistical_inefficiency()](https://alchemlyb.readthedocs.io/en/latest/preprocessing/alchemlyb.preprocessing.subsampling.html#alchemlyb.preprocessing.subsampling.statistical_inefficiency) (Does this correspond to the `-n UNCORR, --uncorr=UNCORR` feature??)
 - discarding of initial time (`-s EQUILTIME, --skiptime=EQUILTIME`) and more flexible slicing with [preprocessing.subsampling.slicing()](https://alchemlyb.readthedocs.io/en/latest/preprocessing/alchemlyb.preprocessing.subsampling.html#alchemlyb.preprocessing.subsampling.slicing)
 - Extract the energy data from the backward direction (`-e, --backward`) can be done with [preprocessing.subsampling.slicing()](https://alchemlyb.readthedocs.io/en/latest/preprocessing/alchemlyb.preprocessing.subsampling.html#alchemlyb.preprocessing.subsampling.slicing) (... I think ... check!) [@davidlmobley: We would want to make sure it's obvious how to do this, and how to graphically visualize.]
+- overlap matrix and its visualization (since [PR #107](https://github.com/alchemistry/alchemlyb/pull/107))
 
 ## Features in alchemlyb but not in alchemical-analysis
 The following features only exist in alchemlyb
