@@ -6,3 +6,4 @@ When available minutes are posted here on the wiki for reference. (Do not includ
 * [[Minutes 2017-11-27]]
 * [[Minutes 2017-11-13]]
 * [[Minutes 2017-10-30]]
+* [Future of alchemlyb 2021-08-25](https://github.com/alchemistry/alchemlyb/discussions/159)
