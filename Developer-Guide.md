@@ -29,7 +29,8 @@ As a new contributor, add yourself to the file `AUTHORS`.
 * Releases are cut from the master branch and tagged with *MAJOR.MINOR.PATCH* (note: the release tag *determines* the tag because we use [versioneer](https://github.com/warner/python-versioneer/blob/master/INSTALL.md#post-installation-usage), which obtains the release number from the git tag). We do from the master branch:
     1. `git tag <major>.<minor>.<patch>`
     2. `python setup.py sdist bdist_wheel`
-    3. `twine upload dist/*`
+    3. `twine check dist/*` (where `*` stands for the specific release!)
+    4. `twine upload dist/*`
      
 * Note: the tags need to be pushed to GitHub with `git push --tags`. (You can add text to the [releases on GitHub](https://github.com/alchemistry/alchemlyb/releases).) 
 * Packages are published from the tagged (pip package, conda package (TODO), tar balls on GitHub); zenodo DOIs and snapshots are automatically minted.
