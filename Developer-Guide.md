@@ -25,7 +25,9 @@ As a new contributor, add yourself to the file `AUTHORS`.
 
 
 # Release management
+Parts of the process are automated. Releasing requires setting a release git tag and creating a release from the tag in GitHub. Follow the steps below.
 
+## Tagging a release
 * We use [semantic versioning](https://semver.org) MAJOR.MINOR.PATCH (i.e., briefly, major revision changes whenever the API changes in backwards-incompatible manner, MINOR changes for new features, PATCH changes for fixes that correct functionality; as long as MAJOR == 0, we can break the API with increasing MINOR.)
 * Finalize CHANGES.
 * Releases are cut from the master branch and tagged with *MAJOR.MINOR.PATCH* (note: the release tag *determines* the tag because we use [versioneer](https://github.com/warner/python-versioneer/blob/master/INSTALL.md#post-installation-usage), which obtains the release number from the git tag). We do from the master branch for the **PyPI release**
@@ -33,13 +35,24 @@ As a new contributor, add yourself to the file `AUTHORS`.
     2. `git push --tags`
 
 * Note: the tags need to be pushed to GitHub with `git push --tags`. (You can add text to the [releases on GitHub](https://github.com/alchemistry/alchemlyb/releases).)
-
 * This will automatically trigger a github action (named `deploy`) to use pypa's `build` tool to create a tarball and & pure Python wheel and upload it on [testpypi](https://test.pypi.org/project/alchemlyb)
+
+### Test the package
 * Once uploaded to testpypi, please check locally that the build is working as intended. In a clean environment do:
     1. `pip install -i https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple alchemlyb=="version number"`
     2. `pip install pytest`
     3. `pip install https://github.com/alchemistry/alchemtest/archive/master.zip`
     4. `pytest --pyargs alchemlyb`
 
-* After this, create a [release on GitHub](https://github.com/alchemistry/alchemlyb/releases); zenodo DOIs and snapshots are automatically minted.
+## PyPi release
+* After a successful test of the testpypi package, create a [release on GitHub](https://github.com/alchemistry/alchemlyb/releases); zenodo DOIs and snapshots are automatically minted.
 * The release will trigger the `deploy` action again, which will this time upload the tarball and wheel to [PyPI](https://pypi.org/project/alchemlyb/).
+
+## Conda package
+*Conda releases are still experimental* (Jun 2022)
+
+* https://anaconda.org/conda-forge/alchemlyb
+* https://github.com/conda-forge/alchemlyb-feedstock/
+
+Make a release on PyPi and wait for the regrocf autobot to open a PR on the feedstock. Review and merge the PR.
+
