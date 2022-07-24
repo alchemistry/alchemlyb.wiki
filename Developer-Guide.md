@@ -54,5 +54,5 @@ Parts of the process are automated. Releasing requires setting a release git tag
 * https://anaconda.org/conda-forge/alchemlyb
 * https://github.com/conda-forge/alchemlyb-feedstock/
 
-Make a release on PyPi and wait for the regrocf autobot to open a PR on the feedstock. Review and merge the PR.
+Make a release on PyPi and wait for the regrocf autobot to open a PR on the feedstock. If there are no problems, the bot will aut-merge and the conda package will be built. (This can take up to 24h.) If there are issues, review, fix, and then and manually merge the PR.
 
