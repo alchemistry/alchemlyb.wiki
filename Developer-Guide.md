@@ -23,6 +23,19 @@ Discuss all issues related to a PR in the comments to the PR.
 
 As a new contributor, add yourself to the file `AUTHORS`.
 
+## Style Guide
+We use [`black`](https://github.com/psf/black) since PR [#280](https://github.com/alchemistry/alchemlyb/pull/280) so you don't need to think too hard about Python code formatting.
+
+For **doc strings** we follow the [NumPy docstring standard](https://numpydoc.readthedocs.io/en/latest/format.html#docstring-standard).
+
+## Testing
+We use [pytest](https://docs.pytest.org/). We use *fixtures* to set up data for the tests.
+
+Since PR [#278](https://github.com/alchemistry/alchemlyb/pull/278) most of the fixtures are collected in `conftest.py` and made available _globally_ for all tests (see Issue #206 for additional details).
+
+**New code should be covered to nearly 100% with tests.**
+
+
 
 # Release management
 Parts of the process are automated. Releasing requires setting a release git tag and creating a release from the tag in GitHub. Follow the steps below.
