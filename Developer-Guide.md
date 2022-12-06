@@ -31,7 +31,7 @@ For **doc strings** we follow the [NumPy docstring standard](https://numpydoc.re
 ## Testing
 We use [pytest](https://docs.pytest.org/). We use *fixtures* to set up data for the tests.
 
-Since PR [#278](https://github.com/alchemistry/alchemlyb/pull/278) most of the fixtures are collected in `conftest.py` and made available _globally_ for all tests (see Issue #206 for additional details).
+Since PR [#278](https://github.com/alchemistry/alchemlyb/pull/278), the parsing operations for non-parsing related unit tests are done at the `conftest.py` as a fixture and made available _globally_ for all tests (see Issue #206 for additional details). Any additional operations should be made in the local test file.
 
 **New code should be covered to nearly 100% with tests.**
 
