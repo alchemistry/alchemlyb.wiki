@@ -56,6 +56,7 @@ Parts of the process are automated. Releasing requires setting a release git tag
     2. `pip install pytest`
     3. `pip install https://github.com/alchemistry/alchemtest/archive/master.zip`
     4. `pytest --pyargs alchemlyb`
+* If the package test fails, solve the problem and try building the package locally (`python setup.py sdist` or using [`build`](https://pypa-build.readthedocs.io/en/stable/index.html)) and install the local package for testing.
 
 ### Note
 For Mac with Apple Chip, the Jax installed with pip would not work. One needs to install Conda Jax before step 4.
