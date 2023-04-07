@@ -57,6 +57,10 @@ Parts of the process are automated. Releasing requires setting a release git tag
     3. `pip install https://github.com/alchemistry/alchemtest/archive/master.zip`
     4. `pytest --pyargs alchemlyb`
 
+### Note
+For Mac with Apple Chip, the Jax installed with pip would not work. One needs to install Conda Jax before step 4.
+`conda install jax`
+
 ## PyPi release
 * After a successful test of the testpypi package, create a [release on GitHub](https://github.com/alchemistry/alchemlyb/releases); zenodo DOIs and snapshots are automatically minted.
 * The release will trigger the `deploy` action again, which will this time upload the tarball and wheel to [PyPI](https://pypi.org/project/alchemlyb/).
