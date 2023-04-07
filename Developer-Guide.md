@@ -40,11 +40,11 @@ Since PR [#278](https://github.com/alchemistry/alchemlyb/pull/278), the parsing 
 # Release management
 Parts of the process are automated. Releasing requires setting a release git tag and creating a release from the tag in GitHub. Follow the steps below.
 
-## Tagging a release
+## Tagging a release candidate
 * We use [semantic versioning](https://semver.org) MAJOR.MINOR.PATCH (i.e., briefly, major revision changes whenever the API changes in backwards-incompatible manner, MINOR changes for new features, PATCH changes for fixes that correct functionality; as long as MAJOR == 0, we can break the API with increasing MINOR.)
 * Finalize CHANGES.
-* Releases are cut from the master branch and tagged with *MAJOR.MINOR.PATCH* (note: the release tag *determines* the tag because we use [versioneer](https://github.com/warner/python-versioneer/blob/master/INSTALL.md#post-installation-usage), which obtains the release number from the git tag). We do from the master branch for the **PyPI release**
-    1. `git tag <major>.<minor>.<patch>`
+* Releases are cut from the master branch and tagged with *MAJOR.MINOR.PATCH.LABEL* (note: the release tag *determines* the tag because we use [versioneer](https://github.com/warner/python-versioneer/blob/master/INSTALL.md#post-installation-usage), which obtains the release number from the git tag). Given that the same tag cannot be uploaded to pypi twice, we use LABEL to test the build and fix it if necessary (<major>.<minor>.<patch>.rc1 > <major>.<minor>.<patch>.rc2). We do from the master branch for the **PyPI release**
+    1. `git tag <major>.<minor>.<patch>.rc1`
     2. `git push --tags`
 
 * Note: the tags need to be pushed to GitHub with `git push --tags`. (You can add text to the [releases on GitHub](https://github.com/alchemistry/alchemlyb/releases).)
@@ -57,13 +57,14 @@ Parts of the process are automated. Releasing requires setting a release git tag
     3. `pip install https://github.com/alchemistry/alchemtest/archive/master.zip`
     4. `pytest --pyargs alchemlyb`
 * If the package test fails, solve the problem and try building the package locally (`python setup.py sdist` or using [`build`](https://pypa-build.readthedocs.io/en/stable/index.html)) and install the local package for testing.
+Once you fixed the problem, reupload it to testpypi with a new label (<major>.<minor>.<patch>.rc2) and repeat the test process.
 
 ### Note
 For Mac with Apple Chip, the Jax installed with pip would not work. One needs to install Conda Jax before step 4.
 `conda install jax`
 
 ## PyPi release
-* After a successful test of the testpypi package, create a [release on GitHub](https://github.com/alchemistry/alchemlyb/releases); zenodo DOIs and snapshots are automatically minted.
+* After a successful test of the testpypi package, create a new tag `<major>.<minor>.<patch>` and do a final testing on testpypi. Then create a [release on GitHub](https://github.com/alchemistry/alchemlyb/releases); zenodo DOIs and snapshots are automatically minted.
 * The release will trigger the `deploy` action again, which will this time upload the tarball and wheel to [PyPI](https://pypi.org/project/alchemlyb/).
 
 ## Conda package
