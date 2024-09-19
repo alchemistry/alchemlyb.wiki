@@ -56,7 +56,7 @@ Parts of the process are automated. Releasing requires setting a release git tag
     2. `pip install pytest`
     3. `pip install https://github.com/alchemistry/alchemtest/archive/master.zip`
     4. `pytest --pyargs alchemlyb`
-* If the package test fails, solve the problem and try building the package locally (`python setup.py sdist` or using [`build`](https://pypa-build.readthedocs.io/en/stable/index.html)) and install the local package for testing.
+* If the package test fails, solve the problem and try building the package locally (`python -m build` with [`build`](https://pypa-build.readthedocs.io/en/stable/index.html)) and install the local package for testing.
 Once you fixed the problem, reupload it to testpypi with a new label (<major>.<minor>.<patch>.rc2) and repeat the test process.
 
 ### Note
@@ -68,10 +68,10 @@ For Mac with Apple Chip, the Jax installed with pip would not work. One needs to
 * The release will trigger the `deploy` action again, which will this time upload the tarball and wheel to [PyPI](https://pypi.org/project/alchemlyb/).
 
 ## Conda package
-*Conda releases are still experimental* (Jun 2022)
+Conda packages are released on conda-forge.
 
 * https://anaconda.org/conda-forge/alchemlyb
 * https://github.com/conda-forge/alchemlyb-feedstock/
 
-Make a release on PyPi and wait for the regrocf autobot to open a PR on the feedstock. If there are no problems, the bot will aut-merge and the conda package will be built. (This can take up to 24h.) If there are issues, review, fix, and then and manually merge the PR.
+Make a release on PyPi and wait for the regrocf autobot to open a PR on the feedstock. If there are no problems, the bot will auto-merge and the conda package will be built. (This can take up to 24h.) If there are issues, review, fix, and then and manually merge the PR.
 
